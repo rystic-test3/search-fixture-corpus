@@ -1,0 +1,1 @@
+qzvcode QZVCASEWORD appears in upper case only
